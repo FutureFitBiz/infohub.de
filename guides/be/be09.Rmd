@@ -291,7 +291,7 @@ CSR Europe ist ein führendes europäisches Unternehmensnetzwerk für soziale Ve
 
 Das CAO ist die unabhängige Beschwerdestelle für die Internationale Finanz-Corporation (IFC) und die Multilaterale Investitionsgarantie-Agentur (MIGA). Es hat einen [ Leitfaden zur Konzeption und Umsetzung von Beschwerdemechanismen für Entwicklungsprojekte](http://www.cao-ombudsman.org/howwework/advisor/documents/implemgrieveng.pdf) veröffentlicht.
 
-[^1#be09-1]: Wir verwenden die Definition der Global Reporting Initiative für eine (lokale) Gemeinschaft: Personen oder Personengruppen, die in Gebieten leben und/oder arbeiten, die durch die Geschäftstätigkeit einer Organisation wirtschaftlich, sozial oder ökologisch (positiv oder negativ) beeinflusst werden.@Gri16 Alle wichtigen Definitionen finden Sie unter [**Schlüsselbegriffe und Definitionen**](#def).
+[^1#be09-1]: Wir verwenden die Definition der Global Reporting Initiative für eine (lokale) Gemeinschaft: Personen oder Personengruppen, die in Gebieten leben und/oder arbeiten, die durch die Geschäftstätigkeit einer Organisation wirtschaftlich, sozial oder ökologisch (positiv oder negativ) beeinflusst werden. @Gri16 Alle wichtigen Definitionen finden Sie unter [**Schlüsselbegriffe und Definitionen**](#def).
 
 [^2#be09-2]: Dies ist eine der acht Eigenschaften einer zukunftsfähigen Gesellschaft – weitere Einzelheiten finden Sie im [**Methodischer Leitfaden**](#mg-figure-4-2).
 
