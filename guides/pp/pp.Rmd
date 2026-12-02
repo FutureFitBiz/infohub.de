@@ -1182,7 +1182,7 @@ Abbildung 12: Schlüsselkonzepte für die Bewertung: Stakeholder, Umfang, Tiefe,
     <td style="text-align:center">N/A</td>
   </tr>
   <tr class="odd">
-    <td style="text-align:center"><b>Skala</td>
+    <td style="text-align:center"><b>Umfang</td>
     <td style="text-align:center">Die Anzahl der Menschen, die das Ergebnis erfahren, oder, falls relevant, die von der Veränderung betroffene Umweltfläche</td>
     <td style="text-align:center">N/A</td>
     <td style="text-align:center">Anzahl der betroffenen Personen, Gemeinschaften oder Landflächen bestimmen</td>
@@ -1235,7 +1235,7 @@ Abbildung 13: So bewerten Sie Projekteingaben.
     <td><b>Projektzusammenfassung:</b> Eine kurze Beschreibung des Projekts, die erläutert, wie es zur Positiven Maßnahme beitragen soll. Dazu gehören:<br/><ul><li>Der adressierte Stakeholder (z. B. Einzelperson oder Umwelt)</li><li>Merkmale des Stakeholders: Soziodemografische und verhaltensbezogene Merkmale des Stakeholders (z. B. Alter, Geschlecht, Überzeugungen) bzw. bei der Umwelt physische Merkmale (z. B. Art des Ökosystems)</li><li>Geografie: Wo das Ergebnis bzw. die Ergebnisse voraussichtlich eintreten werden<</li></ul></td>
   </tr>
   <tr class="odd">
-    <td><b><i>Beabsichtigte</i> Skala:</b> Die Anzahl der Menschen oder die Umweltfläche, die voraussichtlich vom Projekt betroffen sein wird</td>
+    <td><b><i>Beabsichtigter</i> Umfang:</b> Die Anzahl der Menschen oder die Umweltfläche, die voraussichtlich vom Projekt betroffen sein wird</td>
   </tr>
   <tr class="odd">
     <td><b><i>Beabsichtigte</i> Tiefe:</b> Das beabsichtigte Ausmaß der sozialen oder ökologischen Veränderung, die der Stakeholder erfahren kann</td>
@@ -1247,10 +1247,10 @@ Abbildung 13: So bewerten Sie Projekteingaben.
     <td><b><i>Beabsichtigte</i> Bedeutungskategorie:</b> Deckung eines geringen, erheblichen oder hohen Bedarfs</td>
   </tr>
   <tr class="odd">
-    <td><b><i>Mögliche</i> Zielkonflikte:</b> Negative Ergebnisse, die sich aus dem Projekt ergeben könnten</td>
+    <td><b><i>Mögliche</i> Kompromisse:</b> Negative Ergebnisse, die sich aus dem Projekt ergeben könnten</td>
   </tr>
   <tr class="odd">
-    <td><b>Evidenz:</b> Quantitative und/oder qualitative Evidenz sowie Angaben zu den verwendeten Messmethoden für:<br/><ul><li>Beabsichtigte Skala</li><li>Beabsichtigte Tiefe</li><li>Beabsichtigte Dauerkategorie</li><li>Beabsichtigte Bedeutungskategorie</li></ul>Beachten Sie, dass für alle identifizierten Ergebnisse, sowohl positive als auch negative, Evidenz bereitgestellt werden sollte</td>
+    <td><b>Evidenz:</b> Quantitative und/oder qualitative Evidenz sowie Angaben zu den verwendeten Messmethoden für:<br/><ul><li>Beabsichtigter Umfang</li><li>Beabsichtigte Tiefe</li><li>Beabsichtigte Dauerkategorie</li><li>Beabsichtigte Bedeutungskategorie</li></ul>Beachten Sie, dass für alle identifizierten Ergebnisse, sowohl positive als auch negative, Evidenz bereitgestellt werden sollte</td>
   </tr>
   </tbody>
 </table>
@@ -1283,7 +1283,7 @@ Abbildung 14: So bewerten Sie die Projektergebnisse.
     <td><b>Projektzusammenfassung:</b> Eine kurze Beschreibung des Projekts, die erläutert, wie es zur Positiven Maßnahme beitragen soll. Dazu gehören:<br/><ul><li>Der adressierte Stakeholder (z. B. Einzelperson oder Umwelt)</li><li>Merkmale des Stakeholders: Soziodemografische und verhaltensbezogene Merkmale des Stakeholders (z. B. Alter, Geschlecht, Überzeugungen) bzw. bei der Umwelt physische Merkmale (z. B. Art des Ökosystems)</li><li>Geografie: Wo das Ergebnis bzw. die Ergebnisse voraussichtlich eintreten werden</li></ul></td>
   </tr>
   <tr class="odd">
-    <td><b><i>Beabsichtigte</i> Skala:</b> Die Anzahl der Menschen oder die Umweltfläche, die voraussichtlich vom Projekt betroffen sein wird</td>
+    <td><b><i>Beabsichtigter</i> Umfang:</b> Die Anzahl der Menschen oder die Umweltfläche, die voraussichtlich vom Projekt betroffen sein wird</td>
   </tr>
   <tr class="odd">
     <td><b><i>Beabsichtigte</i> Tiefe:</b> Das beabsichtigte Ausmaß der sozialen oder ökologischen Veränderung, die der Stakeholder erfahren kann</td>
@@ -1295,10 +1295,10 @@ Abbildung 14: So bewerten Sie die Projektergebnisse.
     <td><b><i>Beabsichtigte</i> Bedeutungskategorie:</b> Deckung eines geringen, erheblichen oder hohen Bedarfs</td>
   </tr>
   <tr class="odd">
-    <td><b><i>Mögliche</i> Zielkonflikte:</b> Negative Ergebnisse, die sich aus dem Projekt ergeben könnten</td>
+    <td><b><i>Mögliche</i> Kompromisse:</b> Negative Ergebnisse, die sich aus dem Projekt ergeben könnten</td>
   </tr>
   <tr class="odd">
-    <td><b>Evidenz:</b> Quantitative und/oder qualitative Evidenz sowie Angaben zu den verwendeten Messmethoden für:<br/><ul><li>Beabsichtigte Skala</li><li>Beabsichtigte Tiefe</li><li>Beabsichtigte Dauerkategorie</li><li>Beabsichtigte Bedeutungskategorie</li></ul>Beachten Sie, dass für alle identifizierten Ergebnisse, sowohl positive als auch negative, Evidenz bereitgestellt werden sollte</td>
+    <td><b>Evidenz:</b> Quantitative und/oder qualitative Evidenz sowie Angaben zu den verwendeten Messmethoden für:<br/><ul><li>Beabsichtigter Umfang</li><li>Beabsichtigte Tiefe</li><li>Beabsichtigte Dauerkategorie</li><li>Beabsichtigte Bedeutungskategorie</li></ul>Beachten Sie, dass für alle identifizierten Ergebnisse, sowohl positive als auch negative, Evidenz bereitgestellt werden sollte</td>
   </tr>
   </tbody>
 </table>
@@ -1326,7 +1326,7 @@ Abbildung 15: So bewerten Sie Projektergebnisse.
     <td style="text-align:center"; width=60%>Kontextdaten</td>
 </tr>
   <tr class="odd">
-    <td><b>Skala:</b><br/> Die Anzahl der Menschen oder die Umweltfläche, die vom Projekt betroffen sind</td>
+    <td><b>Umfang:</b><br/> Die Anzahl der Menschen oder die Umweltfläche, die vom Projekt betroffen sind</td>
     <td><b>Positive Maßnahme:</b> Die Art(en) des Ergebnisses, die das Projekt liefern soll</td>
   </tr>
   <tr class="odd">
@@ -1341,13 +1341,13 @@ Abbildung 15: So bewerten Sie Projektergebnisse.
   </tr>
   <tr class="odd">
     <td><b>Bedeutung:</b><br/> Die bestätigte Wichtigkeit des Ergebnisses für den Stakeholder</td>
-    <td rowspan="3"><b>Evidenz:</b> Quantitative und/oder qualitative Evidenz sowie Angaben zu den verwendeten Messmethoden für:<br/><ul><li>Beabsichtigte Skala</li><li>Beabsichtigte Tiefe</li><li>Beabsichtigte Dauerkategorie</li><li>Beabsichtigte Bedeutungskategorie</li></ul>Beachten Sie, dass für alle identifizierten Ergebnisse, sowohl positive als auch negative, Evidenz bereitgestellt werden sollte</td>
+    <td rowspan="3"><b>Evidenz:</b> Quantitative und/oder qualitative Evidenz sowie Angaben zu den verwendeten Messmethoden für:<br/><ul><li>Beabsichtigter Umfang</li><li>Beabsichtigte Tiefe</li><li>Beabsichtigte Dauerkategorie</li><li>Beabsichtigte Bedeutungskategorie</li></ul>Beachten Sie, dass für alle identifizierten Ergebnisse, sowohl positive als auch negative, Evidenz bereitgestellt werden sollte</td>
   </tr>
   <tr class="odd">
     <td><b>Bedeutungskategorie:</b><br/> Deckung eines geringen, erheblichen oder hohen Bedarfs</td>
   </tr>
   <tr class="odd">
-    <td><b>Zielkonflikte:</b> Die Tiefe, Dauer und Bedeutung etwaiger negativer Ergebnisse, die sich aus dem Projekt ergeben</td>
+    <td><b>Kompromisse:</b> Die Tiefe, Dauer und Bedeutung etwaiger negativer Ergebnisse, die sich aus dem Projekt ergeben</td>
   </tr>
   </tbody>
 </table>
@@ -1375,7 +1375,7 @@ Abbildung 16: So bewerten Sie die Projektauswirkungen.
     <td style="text-align:center"; width=60%>Kontextdaten</td>
 </tr>
   <tr class="odd">
-    <td><b>Skala:</b><br/>Die Anzahl der Menschen oder die Umweltfläche, die vom Projekt betroffen sind</td>
+    <td><b>Umfang:</b><br/>Die Anzahl der Menschen oder die Umweltfläche, die vom Projekt betroffen sind</td>
     <td><b>Positive Maßnahme:</b> Die Art(en) des Ergebnisses, die das Projekt liefern soll</td>
   </tr>
   <tr class="odd">
@@ -1390,13 +1390,13 @@ Abbildung 16: So bewerten Sie die Projektauswirkungen.
   </tr>
   <tr class="odd">
     <td><b>Bedeutung:</b><br/>Die bestätigte Wichtigkeit des Ergebnisses für den Stakeholder</td>
-    <td rowspan="3"><b>Evidenz:</b> Quantitative und/oder qualitative Evidenz sowie Angaben zu den verwendeten Messmethoden für:<br/><ul><li>Beabsichtigte Skala</li><li>Beabsichtigte Tiefe</li><li>Beabsichtigte Dauerkategorie</li><li>Beabsichtigte Bedeutungskategorie</li></ul>Beachten Sie, dass für alle identifizierten Ergebnisse, sowohl positive als auch negative, Evidenz bereitgestellt werden sollte</td>
+    <td rowspan="3"><b>Evidenz:</b> Quantitative und/oder qualitative Evidenz sowie Angaben zu den verwendeten Messmethoden für:<br/><ul><li>Beabsichtigter Umfang</li><li>Beabsichtigte Tiefe</li><li>Beabsichtigte Dauerkategorie</li><li>Beabsichtigte Bedeutungskategorie</li></ul>Beachten Sie, dass für alle identifizierten Ergebnisse, sowohl positive als auch negative, Evidenz bereitgestellt werden sollte</td>
   </tr>
   <tr class="odd">
     <td><b>Bedeutungskategorie:</b><br/>Deckung eines geringen, erheblichen oder hohen Bedarfs</td>
   </tr>
   <tr class="odd">
-    <td><b>Zielkonflikte:</b> Die Tiefe, Dauer und Bedeutung etwaiger negativer Ergebnisse, die sich aus dem Projekt ergeben</td>
+    <td><b>Kompromisse:</b> Die Tiefe, Dauer und Bedeutung etwaiger negativer Ergebnisse, die sich aus dem Projekt ergeben</td>
   </tr>
   </tbody>
 </table>
@@ -1432,7 +1432,7 @@ Nach drei Jahren bewertet ACME die Auswirkungen des Projekts. Während die Landw
 
 Stattdessen konzentriert es seine Bewertung darauf, wie seine Bemühungen sicherstellen konnten [**Die Fähigkeiten der Menschen werden gestärkt**](#pp17).
 
-####### Skala {-}
+####### Umfang {-}
 
 Insgesamt haben sich 60 Landwirte für die Schulung angemeldet und daran teilgenommen. Nach sechs Monaten stellte sich heraus, dass 40 der ursprünglich 60 Landwirte das Gelernte aktiv anwendeten.
 
@@ -1542,7 +1542,7 @@ d. Aerosols. @Ste
 
 ##### 3. Warum gilt nicht jede Energie aus Abfall als erneuerbar? {-#pp-faq-3}
 
-Restmüll enthält oft eine Mischung aus biogenen Materialien wie Lebensmittelabfällen und Altholz, aber auch Materialien aus fossilen Quellen, wie zum Beispiel Kunststoffe. Aus diesem Grund gilt die aus solchen Abfällen gewonnene Energie nicht als erneuerbar.
+Restabfall enthält oft eine Mischung aus biogenen Materialien wie Lebensmittelabfällen und Altholz, aber auch Materialien aus fossilen Quellen, wie zum Beispiel Kunststoffe. Aus diesem Grund gilt die aus solchen Abfällen gewonnene Energie nicht als erneuerbar.
 
 ##### 4. Wie sollen glaubwürdige Produktvergleiche durchgeführt werden? {-#pp-faq-4}
 

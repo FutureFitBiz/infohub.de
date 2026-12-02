@@ -418,7 +418,7 @@ Es ist so konzipiert, dass es auch von Nicht-Wasserexperten einfach verwendet we
 
 [^1#be02-1]: Das bedeutet nicht, dass ein Unternehmen „die Wasserhähne aufgedreht lassen“ sollte, wenn es sich in einem Gebiet mit Wasserreichtum befindet. Ein Unternehmen sollte sich bemühen, verantwortungsvoll mit den Wasserressourcen umzugehen - siehe Abschnitt „Definitionen“ für eine Erläuterung des Begriffs '[water stewardship](#def-water-stewardship)'.
 
-[^2#be02-2]: Zu beachten ist, dass dies alle Arten von Einleitungen umfasst, die entweder als [Wassereinleitungen](#def-water-discharge), [Abwasser](#def-effluent) oder [Abwässer](#def-wastewater) eingestuft werden können.
+[^2#be02-2]: Zu beachten ist, dass dies alle Arten von Einleitungen umfasst, die entweder als [Wassereinleitungen](#def-water-discharge), [Ablauf (Effluent)](#def-effluent) oder [Abwasser](#def-wastewater) eingestuft werden können.
 
 [^3#be02-3]: Diese Fragen wurden durch die von der [CEO Water Mandate](#be02-ceo-water) und [Alliance for Water Stewardship](#be02-aws).
 
